@@ -1,0 +1,6 @@
+{
+  "name": "Son Granizados",
+  "description": "Sistema de Punto de Venta (POS) y gestión offline-first diseñado para Son Granizados, con control de ventas, inventario de insumos, turnos, promociones, combos y auditoría en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,534 @@
+{
+  "users": [
+    {
+      "id": "usr-admin",
+      "email": "admin@granizados.com",
+      "nombre": "Administrador Principal",
+      "rol": "Admin",
+      "estado": "Activo",
+      "password_hash": "admin123",
+      "created_at": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "usr-juan",
+      "email": "juan@granizados.com",
+      "nombre": "Juan Pérez",
+      "rol": "Empleado",
+      "estado": "Activo",
+      "password_hash": "juan123",
+      "created_at": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "usr-maria",
+      "email": "maria@granizados.com",
+      "nombre": "María Castro",
+      "rol": "Empleado",
+      "estado": "Activo",
+      "password_hash": "maria123",
+      "created_at": "2026-06-25T21:25:02.319Z"
+    }
+  ],
+  "empleados": [
+    {
+      "id": "emp-juan",
+      "user_id": "usr-juan",
+      "nombre": "Juan",
+      "apellido": "Pérez",
+      "telefono": "3001234567",
+      "salario": 1300000,
+      "estado": "Activo",
+      "created_at": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "emp-maria",
+      "user_id": "usr-maria",
+      "nombre": "María",
+      "apellido": "Castro",
+      "telefono": "3117654321",
+      "salario": 1300000,
+      "estado": "Activo",
+      "created_at": "2026-06-25T21:25:02.319Z"
+    }
+  ],
+  "turnos": [],
+  "ventas": [],
+  "venta_correcciones": [],
+  "inventario": [
+    {
+      "id": "inv-mezcla-mango",
+      "nombre": "Mezcla de Mango",
+      "tipo": "insumo",
+      "cantidad_actual": 15000,
+      "cantidad_minima": 3000,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-mezcla-fresa",
+      "nombre": "Mezcla de Fresa",
+      "tipo": "insumo",
+      "cantidad_actual": 12000,
+      "cantidad_minima": 3000,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-mezcla-maracuya",
+      "nombre": "Mezcla de Maracuyá",
+      "tipo": "insumo",
+      "cantidad_actual": 8000,
+      "cantidad_minima": 2000,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-mezcla-blueberry",
+      "nombre": "Mezcla de Blueberry",
+      "tipo": "insumo",
+      "cantidad_actual": 6000,
+      "cantidad_minima": 2000,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-mezcla-oreo",
+      "nombre": "Mezcla de Oreo Cream",
+      "tipo": "insumo",
+      "cantidad_actual": 5000,
+      "cantidad_minima": 1500,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-mezcla-margarita",
+      "nombre": "Mezcla Margarita (Licor)",
+      "tipo": "insumo",
+      "cantidad_actual": 4000,
+      "cantidad_minima": 1500,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-mezcla-mojito",
+      "nombre": "Mezcla Mojito (Licor)",
+      "tipo": "insumo",
+      "cantidad_actual": 1200,
+      "cantidad_minima": 1500,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-vaso-8oz",
+      "nombre": "Vasos 8 oz",
+      "tipo": "vaso",
+      "cantidad_actual": 350,
+      "cantidad_minima": 100,
+      "unidad": "unidades",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-vaso-12oz",
+      "nombre": "Vasos 12 oz",
+      "tipo": "vaso",
+      "cantidad_actual": 25,
+      "cantidad_minima": 50,
+      "unidad": "unidades",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-vaso-16oz",
+      "nombre": "Vasos 16 oz",
+      "tipo": "vaso",
+      "cantidad_actual": 420,
+      "cantidad_minima": 100,
+      "unidad": "unidades",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-tapas",
+      "nombre": "Tapas de Vaso",
+      "tipo": "tapa",
+      "cantidad_actual": 600,
+      "cantidad_minima": 150,
+      "unidad": "unidades",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-pitillos",
+      "nombre": "Pitillos / Pajillas",
+      "tipo": "pitillo",
+      "cantidad_actual": 75,
+      "cantidad_minima": 100,
+      "unidad": "unidades",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-top-oreo",
+      "nombre": "Topping Oreo triturada",
+      "tipo": "topping",
+      "cantidad_actual": 2000,
+      "cantidad_minima": 500,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-top-gomitas",
+      "nombre": "Topping Gomitas ácidas",
+      "tipo": "topping",
+      "cantidad_actual": 1500,
+      "cantidad_minima": 500,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-top-choco",
+      "nombre": "Topping Chispas Choco",
+      "tipo": "topping",
+      "cantidad_actual": 1000,
+      "cantidad_minima": 300,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-top-leche",
+      "nombre": "Topping Leche condensada",
+      "tipo": "topping",
+      "cantidad_actual": 1200,
+      "cantidad_minima": 300,
+      "unidad": "ml",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    },
+    {
+      "id": "inv-bolsa-mango",
+      "nombre": "Bolsa Pulpa Mango",
+      "tipo": "insumo",
+      "cantidad_actual": 1,
+      "cantidad_minima": 5,
+      "unidad": "unidades",
+      "ultima_actualizacion": "2026-06-25T21:25:02.319Z"
+    }
+  ],
+  "desperdicios": [],
+  "cortesias": [],
+  "compras": [],
+  "auditoria": [],
+  "productos": [
+    {
+      "id": "sab-mango-tam-8oz",
+      "sabor_id": "sab-mango",
+      "tamano_id": "tam-8oz",
+      "precio_base": 4000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-mango-tam-12oz",
+      "sabor_id": "sab-mango",
+      "tamano_id": "tam-12oz",
+      "precio_base": 6000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-mango-tam-16oz",
+      "sabor_id": "sab-mango",
+      "tamano_id": "tam-16oz",
+      "precio_base": 8000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-fresa-tam-8oz",
+      "sabor_id": "sab-fresa",
+      "tamano_id": "tam-8oz",
+      "precio_base": 4000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-fresa-tam-12oz",
+      "sabor_id": "sab-fresa",
+      "tamano_id": "tam-12oz",
+      "precio_base": 6000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-fresa-tam-16oz",
+      "sabor_id": "sab-fresa",
+      "tamano_id": "tam-16oz",
+      "precio_base": 8000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-maracuya-tam-8oz",
+      "sabor_id": "sab-maracuya",
+      "tamano_id": "tam-8oz",
+      "precio_base": 4000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-maracuya-tam-12oz",
+      "sabor_id": "sab-maracuya",
+      "tamano_id": "tam-12oz",
+      "precio_base": 6000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-maracuya-tam-16oz",
+      "sabor_id": "sab-maracuya",
+      "tamano_id": "tam-16oz",
+      "precio_base": 8000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-blueberry-tam-8oz",
+      "sabor_id": "sab-blueberry",
+      "tamano_id": "tam-8oz",
+      "precio_base": 4000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-blueberry-tam-12oz",
+      "sabor_id": "sab-blueberry",
+      "tamano_id": "tam-12oz",
+      "precio_base": 6000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-blueberry-tam-16oz",
+      "sabor_id": "sab-blueberry",
+      "tamano_id": "tam-16oz",
+      "precio_base": 8000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-oreo-tam-8oz",
+      "sabor_id": "sab-oreo",
+      "tamano_id": "tam-8oz",
+      "precio_base": 4000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-oreo-tam-12oz",
+      "sabor_id": "sab-oreo",
+      "tamano_id": "tam-12oz",
+      "precio_base": 6000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-oreo-tam-16oz",
+      "sabor_id": "sab-oreo",
+      "tamano_id": "tam-16oz",
+      "precio_base": 8000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-margarita-tam-8oz",
+      "sabor_id": "sab-margarita",
+      "tamano_id": "tam-8oz",
+      "precio_base": 8000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-margarita-tam-12oz",
+      "sabor_id": "sab-margarita",
+      "tamano_id": "tam-12oz",
+      "precio_base": 12000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-margarita-tam-16oz",
+      "sabor_id": "sab-margarita",
+      "tamano_id": "tam-16oz",
+      "precio_base": 16000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-mojito-tam-8oz",
+      "sabor_id": "sab-mojito",
+      "tamano_id": "tam-8oz",
+      "precio_base": 8000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-mojito-tam-12oz",
+      "sabor_id": "sab-mojito",
+      "tamano_id": "tam-12oz",
+      "precio_base": 12000,
+      "estado": "Activo"
+    },
+    {
+      "id": "sab-mojito-tam-16oz",
+      "sabor_id": "sab-mojito",
+      "tamano_id": "tam-16oz",
+      "precio_base": 16000,
+      "estado": "Activo"
+    }
+  ],
+  "recetas": [
+    {
+      "id": "rec-sab-mango-tam-8oz",
+      "producto_id": "sab-mango-tam-8oz",
+      "mezcla_ml": 236,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-mango-tam-12oz",
+      "producto_id": "sab-mango-tam-12oz",
+      "mezcla_ml": 354,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-mango-tam-16oz",
+      "producto_id": "sab-mango-tam-16oz",
+      "mezcla_ml": 473,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-fresa-tam-8oz",
+      "producto_id": "sab-fresa-tam-8oz",
+      "mezcla_ml": 236,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-fresa-tam-12oz",
+      "producto_id": "sab-fresa-tam-12oz",
+      "mezcla_ml": 354,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-fresa-tam-16oz",
+      "producto_id": "sab-fresa-tam-16oz",
+      "mezcla_ml": 473,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-maracuya-tam-8oz",
+      "producto_id": "sab-maracuya-tam-8oz",
+      "mezcla_ml": 236,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-maracuya-tam-12oz",
+      "producto_id": "sab-maracuya-tam-12oz",
+      "mezcla_ml": 354,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-maracuya-tam-16oz",
+      "producto_id": "sab-maracuya-tam-16oz",
+      "mezcla_ml": 473,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-blueberry-tam-8oz",
+      "producto_id": "sab-blueberry-tam-8oz",
+      "mezcla_ml": 236,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-blueberry-tam-12oz",
+      "producto_id": "sab-blueberry-tam-12oz",
+      "mezcla_ml": 354,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-blueberry-tam-16oz",
+      "producto_id": "sab-blueberry-tam-16oz",
+      "mezcla_ml": 473,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-oreo-tam-8oz",
+      "producto_id": "sab-oreo-tam-8oz",
+      "mezcla_ml": 236,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-oreo-tam-12oz",
+      "producto_id": "sab-oreo-tam-12oz",
+      "mezcla_ml": 354,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-oreo-tam-16oz",
+      "producto_id": "sab-oreo-tam-16oz",
+      "mezcla_ml": 473,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-margarita-tam-8oz",
+      "producto_id": "sab-margarita-tam-8oz",
+      "mezcla_ml": 236,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-margarita-tam-12oz",
+      "producto_id": "sab-margarita-tam-12oz",
+      "mezcla_ml": 354,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-margarita-tam-16oz",
+      "producto_id": "sab-margarita-tam-16oz",
+      "mezcla_ml": 473,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-mojito-tam-8oz",
+      "producto_id": "sab-mojito-tam-8oz",
+      "mezcla_ml": 236,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-mojito-tam-12oz",
+      "producto_id": "sab-mojito-tam-12oz",
+      "mezcla_ml": 354,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    },
+    {
+      "id": "rec-sab-mojito-tam-16oz",
+      "producto_id": "sab-mojito-tam-16oz",
+      "mezcla_ml": 473,
+      "vasos": 1,
+      "tapas": 1,
+      "pitillos": 1
+    }
+  ]
+}
